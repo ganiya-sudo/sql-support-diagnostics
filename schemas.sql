@@ -1,4 +1,4 @@
-MASTER SCHEMA SETUP
+SCHEMA SETUP
 
 CREATE DATABASE tse_support_practice;
 USE tse_support_practice;
