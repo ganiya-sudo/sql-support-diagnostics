@@ -1,5 +1,5 @@
 # PostgreSQL Support Diagnostics
 
-A practical log of my SQL learning journey, focused on the queries a Technical Support Engineer actually needs. 
+Welcome to my SQL learning log. As a Technical Support Engineer, I use SQL daily to investigate customer issues, verify system health, and check billing statuses.
 
-Instead of abstract theory, this repository contains real-world diagnostic scenarios: finding customer data across multiple tables, checking system health, and troubleshooting issues using explicit joins, data casting, and filtering.
+Instead of trying to be a database administrator, my goal is to be proficient in the queries that actually solve support tickets. This repository contains the schema I built to practice, along with the queries I used to answer realistic customer scenarios.
