@@ -1,5 +1,9 @@
-SCHEMA SETUP
+-- ========================================================
+-- MOCK DATABASE SETUP FOR SUPPORT DIAGNOSTICS
+-- Run this file to create the tables and mock data used in the other queries.
+-- ========================================================
 
+-- Note: If you are using a cloud provider or an existing database, you may not need these first two lines.
 CREATE DATABASE tse_support_practice;
 USE tse_support_practice;
 
@@ -32,7 +36,8 @@ CREATE TABLE billing_invoices (
     invoice_id INT PRIMARY KEY,
     db_id INT, 
     amount_due_usd NUMERIC(10,2),
-    payment_status VARCHAR(20);
+    payment_status VARCHAR(20)
+);
 
 CREATE TABLE system_audit_logs (
     log_id INT PRIMARY KEY,
@@ -40,7 +45,11 @@ CREATE TABLE system_audit_logs (
     raw_billing_limit VARCHAR(50) 
 );
 
-    INSERT INTO cluster_projects VALUES
+-- ========================================================
+-- INSERT MOCK DATA
+-- ========================================================
+
+INSERT INTO cluster_projects VALUES
 (101, 'AcmeCorp', 'us-east-1', 45, 120, 'active'),
 (102, 'DevStudio', 'eu-west-1', 12, 8, 'paused'),
 (103, 'BuildIt', 'us-east-1', 150, 450, 'active'),
